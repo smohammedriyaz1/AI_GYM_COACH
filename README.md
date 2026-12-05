@@ -33,19 +33,7 @@ Built from scratch with **Python, Streamlit, MediaPipe, OpenCV and Groq LLMs**.
 - 💾 **Workout history** saved locally in a database
 - 🎨 **Custom UI** with your own styling and fonts
 
-> Edit this list so it matches exactly what your app does.
 
----
-
-## 🎬 Demo
-
-> Add a screenshot or GIF here. Put the file in a `static/` or `assets/` folder and link it:
-
-```markdown
-![App Demo](static/demo.gif)
-```
-
----
 
 ## 🛠 Tech Stack
 
@@ -242,7 +230,6 @@ Contributions are welcome.
 **Mohammed Riyaz**
 
 - GitHub: [@smohammedriyaz1](https://github.com/smohammedriyaz1)
-- LinkedIn: [[add your LinkedIn link here]](https://www.linkedin.com/in/s-mohammed-riyaz/)]
 
 ---
 
